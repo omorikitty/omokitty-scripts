@@ -1,0 +1,1610 @@
+{
+ "Account V2 State": "f5114y3V3IgjFsOvxfxUmD7k9L7pFsGB2dvqa4k6B3vBhKHkiRvk4X76bOM7jJDeO0KUq/3/Mb9LjJa5xSz3paKNtCbUeAputOew1o4srPNlxiTtNdjP3jsOrermsHK3GMie5oBt+uC6mfAw2TIdN/fq9u3GduS3PI82oyCfxstiDs3l5vEpvQ/CwPuSN/X6tMGoaIIvCnb//6jXkGCw7GPWaJ5j146ZIxbDovyyer9Ygo673yfyttHGuSbUIUI0867n/4Yju+xpi0ames+XkC9Pjqqz/zG3E93cu9E5xLbvwrgm1CFCNPOu5/+GI7vsaYtGpnrPl5AvT46qs65O/1jPju2SIba7upzsMdw1HzjroIZgdnA=",
+ "Achievements": {
+  "Boom Goes the Dynamite": {
+   "Complete": true
+  },
+  "Boxer": {
+   "Complete": true
+  },
+  "Dual Wielding": {
+   "Complete": true
+  },
+  "Flawless Victory": {
+   "Complete": true
+  },
+  "Free Loader": {
+   "Complete": true
+  },
+  "Gold Miner": {
+   "Complete": true
+  },
+  "Got the Moves": {
+   "Complete": true
+  },
+  "In Control": {
+   "Complete": true
+  },
+  "Last Stand God": {
+   "Complete": true
+  },
+  "Last Stand Master": {
+   "Complete": true
+  },
+  "Last Stand Wizard": {
+   "Complete": true
+  },
+  "Mine Games": {
+   "Complete": true
+  },
+  "Off You Go Then": {
+   "Complete": true
+  },
+  "Onslaught God": {
+   "Complete": true
+  },
+  "Onslaught Master": {
+   "Complete": true
+  },
+  "Onslaught Training Victory": {
+   "Complete": true
+  },
+  "Onslaught Wizard": {
+   "Complete": true
+  },
+  "Precision Bombing": {
+   "Complete": true
+  },
+  "Pro Boxer": {
+   "Complete": true
+  },
+  "Pro Football Shutout": {
+   "Complete": true
+  },
+  "Pro Football Victory": {
+   "Complete": true
+  },
+  "Pro Onslaught Victory": {
+   "Complete": true
+  },
+  "Pro Runaround Victory": {
+   "Complete": true
+  },
+  "Rookie Football Shutout": {
+   "Complete": true
+  },
+  "Rookie Football Victory": {
+   "Complete": true
+  },
+  "Rookie Onslaught Victory": {
+   "Complete": true
+  },
+  "Runaround God": {
+   "Complete": true
+  },
+  "Runaround Master": {
+   "Complete": true
+  },
+  "Runaround Wizard": {
+   "Complete": true
+  },
+  "Sharing is Caring": {
+   "Complete": true
+  },
+  "Stayin' Alive": {
+   "Complete": true
+  },
+  "Super Mega Punch": {
+   "Complete": true
+  },
+  "Super Punch": {
+   "Complete": true
+  },
+  "TNT Terror": {
+   "Complete": true
+  },
+  "Team Player": {
+   "Complete": true
+  },
+  "The Great Wall": {
+   "Complete": true
+  },
+  "The Wall": {
+   "Complete": true
+  },
+  "Uber Football Shutout": {
+   "Complete": true
+  },
+  "Uber Football Victory": {
+   "Complete": true
+  },
+  "Uber Onslaught Victory": {
+   "Complete": true
+  },
+  "Uber Runaround Victory": {
+   "Complete": true
+  }
+ },
+ "Auto Account State": "V2",
+ "Auto Balance Teams": true,
+ "Campaigns": {
+  "BSE": {
+   "BSE Infinite Onslaught": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       88,
+       {
+        "players": [
+         {
+          "character": "Pixel",
+          "name": "\ue030PC325595"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 1.7
+   }
+  },
+  "BSE-2.4p": {
+   "BSE Infinite Onslaught": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       828,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue04d\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 9.7
+   },
+   "Kablooya Onslaught": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       421,
+       {
+        "players": [
+         {
+          "character": "Splash",
+          "name": "\ue047\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       144,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue04d\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 10.0
+   },
+   "Timey Bombnuts": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       339,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue04d\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 8.6
+   }
+  },
+  "BSE-2.4p-C": {
+   "Beyond The Grotto": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       93,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue04d\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 10.0
+   },
+   "Mysterious Swamp": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       894,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue047\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 7.6
+   },
+   "The Beginning": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       1552,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue047\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       567,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue047\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       62,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue047\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 9.4
+   }
+  },
+  "Challenges": {
+   "FIRE BATTLE": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       35,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 0.3
+   },
+   "Infinite Eggkrieg": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       16,
+       {
+        "players": [
+         {
+          "character": "Pixel",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 0.7
+   },
+   "Infinite Onslaught": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       250,
+       {
+        "players": [
+         {
+          "character": "Pixel",
+          "name": "N i m u"
+         }
+        ]
+       }
+      ],
+      [
+       175,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue033\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       117,
+       {
+        "players": [
+         {
+          "character": "Snake Shadow",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       104,
+       {
+        "players": [
+         {
+          "character": "Snake Shadow",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 10.0
+   },
+   "Meteor Shower": {
+    "Complete": false,
+    "High Scores B": {
+     "1 Player": [
+      [
+       11691,
+       {
+        "players": [
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       1990,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue030PC325595"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 10.0
+   },
+   "Pro Ninja Fight": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       12145,
+       {
+        "players": [
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ],
+     "2 Player": [
+      [
+       4928,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         },
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       15476,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         },
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       30368,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         },
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       30468,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         },
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 3.2
+   },
+   "The Last Stand": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       400,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue033\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       135,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       25,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue033\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 4.9
+   }
+  },
+  "Default": {
+   "Onslaught Training": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       386,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue03b\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       159,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue030PC326136"
+         }
+        ]
+       }
+      ],
+      [
+       303,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue030PC448104"
+         }
+        ]
+       }
+      ]
+     ],
+     "2 Player": [
+      [
+       279,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "TheCok"
+         },
+         {
+          "character": "Spaz",
+          "name": "\ue030Device"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 9.6
+   },
+   "Pro Football": {
+    "Complete": true,
+    "High Scores B": {
+     "1 Player": [
+      [
+       7504,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": ",21,-1,-1,1"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 4.0
+   },
+   "Pro Onslaught": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       1408,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": ",21,-1,-1,1"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 10.0
+   },
+   "Pro Runaround": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       2699,
+       {
+        "players": [
+         {
+          "character": "Snake Shadow",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 9.9
+   },
+   "Rookie Football": {
+    "Complete": true,
+    "High Scores B": {
+     "1 Player": [
+      [
+       12948,
+       {
+        "players": [
+         {
+          "character": "Snake Shadow",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 1.2
+   },
+   "Rookie Onslaught": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       439,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       187,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       85,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 10.0
+   },
+   "The Finale": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       310,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue063Zenppay"
+         }
+        ]
+       }
+      ],
+      [
+       95,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       85,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       80,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue03b-B"
+         }
+        ]
+       }
+      ],
+      [
+       80,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       0,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       0,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 6.2
+   },
+   "The Last Stand": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       9675,
+       {
+        "players": [
+         {
+          "character": "Pixel",
+          "name": "\"Nen"
+         }
+        ]
+       }
+      ],
+      [
+       3375,
+       {
+        "players": [
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       2030,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         }
+        ]
+       }
+      ],
+      [
+       1850,
+       {
+        "players": [
+         {
+          "character": "Easter Bunny",
+          "name": "\"Nen"
+         }
+        ]
+       }
+      ],
+      [
+       1030,
+       {
+        "players": [
+         {
+          "character": "Pascal",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       950,
+       {
+        "players": [
+         {
+          "character": "Pixel",
+          "name": "\ue03b\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       910,
+       {
+        "players": [
+         {
+          "character": "Pixel",
+          "name": "Chrollo"
+         }
+        ]
+       }
+      ],
+      [
+       855,
+       {
+        "players": [
+         {
+          "character": "Pixel",
+          "name": "\ue030PC325595"
+         }
+        ]
+       }
+      ],
+      [
+       770,
+       {
+        "players": [
+         {
+          "character": "Taobao Mascot",
+          "name": "Cunumi"
+         }
+        ]
+       }
+      ],
+      [
+       610,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "Bruno"
+         }
+        ]
+       }
+      ]
+     ],
+     "2 Player": [
+      [
+       2650,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         },
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       1440,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         },
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       845,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         },
+         {
+          "character": "Easter Bunny",
+          "name": "\"Nen"
+         }
+        ]
+       }
+      ],
+      [
+       600,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         },
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       360,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         },
+         {
+          "character": "Taobao Mascot",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       330,
+       {
+        "players": [
+         {
+          "character": "Agent Johnson",
+          "name": "\"Cunumi"
+         },
+         {
+          "character": "Easter Bunny",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       190,
+       {
+        "players": [
+         {
+          "character": "Pascal",
+          "name": "AKAPELAA"
+         },
+         {
+          "character": "Pixel",
+          "name": "N i m u"
+         }
+        ]
+       }
+      ],
+      [
+       130,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue047\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         },
+         {
+          "character": "Zoe",
+          "name": "\ue063Zenppay"
+         }
+        ]
+       }
+      ],
+      [
+       90,
+       {
+        "players": [
+         {
+          "character": "Snake Shadow",
+          "name": "\",-8,9000,-1,-1"
+         },
+         {
+          "character": "Pixel",
+          "name": "\"Nen"
+         }
+        ]
+       }
+      ],
+      [
+       70,
+       {
+        "players": [
+         {
+          "character": "Pascal",
+          "name": "AKAPELAA"
+         },
+         {
+          "character": "Pixel",
+          "name": "N i m u"
+         }
+        ]
+       }
+      ]
+     ],
+     "3 Player": [
+      [
+       5,
+       {
+        "players": [
+         {
+          "character": "Mel",
+          "name": "Uther"
+         },
+         {
+          "character": "Zoe",
+          "name": "\u2713\u221a\u2206 HOLA"
+         },
+         {
+          "character": "Spaz",
+          "name": "\ue020ElJotaEmeG1"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 10.0
+   },
+   "Uber Football": {
+    "Complete": true,
+    "High Scores B": {
+     "1 Player": [
+      [
+       3468,
+       {
+        "players": [
+         {
+          "character": "Snake Shadow",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 7.7
+   },
+   "Uber Onslaught": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       2456,
+       {
+        "players": [
+         {
+          "character": "Snake Shadow",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       1931,
+       {
+        "players": [
+         {
+          "character": "Snake Shadow",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 10.0
+   },
+   "Uber Runaround": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       3437,
+       {
+        "players": [
+         {
+          "character": "Snake Shadow",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 9.9
+   }
+  },
+  "Easy": {
+   "Onslaught Training": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       350,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "Conan"
+         }
+        ]
+       }
+      ],
+      [
+       300,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue030PC325595"
+         }
+        ]
+       }
+      ],
+      [
+       277,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "Rose"
+         }
+        ]
+       }
+      ],
+      [
+       31,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue01e\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 10.0
+   },
+   "Pro Football": {
+    "Complete": true,
+    "High Scores B": {
+     "1 Player": [
+      [
+       13877,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 0.4
+   },
+   "Pro Onslaught": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       697,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       580,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ],
+      [
+       493,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 9.4
+   },
+   "Pro Runaround": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       771,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 7.5
+   },
+   "Rookie Football": {
+    "Complete": true,
+    "High Scores B": {
+     "1 Player": [
+      [
+       5112,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "DO BABES"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 5.6
+   },
+   "Rookie Onslaught": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       363,
+       {
+        "players": [
+         {
+          "character": "Pixel",
+          "name": "\ue063Zenppay"
+         }
+        ]
+       }
+      ],
+      [
+       283,
+       {
+        "players": [
+         {
+          "character": "Spaz",
+          "name": "\ue030PC325595"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 10.0
+   },
+   "Uber Football": {
+    "Complete": true,
+    "High Scores B": {
+     "1 Player": [
+      [
+       17034,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue063Zenppay"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 0.5
+   },
+   "Uber Onslaught": {
+    "Complete": true,
+    "High Scores": {
+     "1 Player": [
+      [
+       1210,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue063Zenppay"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 9.3
+   },
+   "Uber Runaround": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       1083,
+       {
+        "players": [
+         {
+          "character": "Zoe",
+          "name": "\ue04d\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 6.7
+   }
+  },
+  "User": {
+   "Snow Nightmare": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       3049,
+       {
+        "players": [
+         {
+          "character": "Pixel",
+          "name": "\ue033\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 2.7
+   },
+   "Xmas Marathon": {
+    "Complete": false,
+    "High Scores": {
+     "1 Player": [
+      [
+       2265,
+       {
+        "players": [
+         {
+          "character": "Pixel",
+          "name": "\ue033\"\u0371S\u03fa\u03faP\uff0d\u0371"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "Rating": 8.2
+   }
+  }
+ },
+ "CloudVals": {
+  "gct": [
+   "asyncio.trsock.TransportSocket",
+   "asyncio.selector_events._SelectorSocketTransport",
+   "TimeoutError",
+   "asyncio.exceptions.CancelledError"
+  ]
+ },
+ "Default Player Profiles": {
+  "Client Input Device #1": "_random",
+  "Client Input Device #2": "__account__",
+  "Client Input Device #3": "__account__",
+  "Client Input Device #5": "__account__",
+  "Client Input Device #6": "__account__",
+  "Client Input Device #7": "__account__",
+  "Client Input Device #8": "\u0627\u0644\u062c\u0632\u0627\u0626\u0631\u064a",
+  "Client Input Device #9": "__account__"
+ },
+ "FFA Series Length": 24,
+ "Fleet Zone Ping Last Flush Time": 1796350890,
+ "Fleet Zone Pings": {
+  "prod": {
+   "columbus.v4": 13.51520512253046,
+   "n_virginia.v4": 1.9555529579520226,
+   "new_york.v4": 5.560691934078932
+  }
+ },
+ "Fleet Zone Pings Updated Time": {
+  "prod": 1796799659
+ },
+ "Free-for-All Playlist Randomize": true,
+ "Free-for-All Playlist Selection": "ServerModePlaylist",
+ "Free-for-All Playlists": {
+  "1v1": [
+   {
+    "settings": {
+     "Allow Negative Scores": false,
+     "Blood": true,
+     "Default Boxing Gloves": false,
+     "Default Impact Bombs": false,
+     "Default Shields": false,
+     "Epic Mode": false,
+     "Extended I-Frames": true,
+     "Kills Partially Heal": true,
+     "Kills to Win Per Player": 15,
+     "Killstreaks": true,
+     "Remove Ragdolls": false,
+     "Time Limit": 0,
+     "Toggleable Powerups": false,
+     "map": "Rampage"
+    },
+    "type": "one-o-one-plugin.OneoOneGame"
+   }
+  ],
+  "ServerModePlaylist": [
+   {
+    "settings": {
+     "map": "Football Stadium"
+    },
+    "type": "testmap.TestGame"
+   },
+   {
+    "settings": {
+     "map": "Tower D"
+    },
+    "type": "testmap.TestGame"
+   }
+  ],
+  "test": [
+   {
+    "settings": {
+     "map": "The Pad"
+    },
+    "type": "testmap.TestGame"
+   }
+  ]
+ },
+ "Idle Exit Minutes": 20.0,
+ "Local Account Name": "Server27252683",
+ "Log Levels": {
+  "ba.net": 10
+ },
+ "Player Profiles": {
+  "\"\u0371S\u03fa\u03faP\uff0d\u0371": {
+   "character": "Agent Johnson",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "global": true,
+   "highlight": [
+    0.13,
+    0.13,
+    0.13
+   ],
+   "icon": "\ue01e"
+  },
+  "PAIGE": {
+   "character": "Pixel",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "global": false,
+   "highlight": [
+    0.13,
+    0.13,
+    0.13
+   ],
+   "icon": "\ue01e"
+  },
+  "Sanraku": {
+   "character": "Zoe",
+   "color": [
+    0,
+    1,
+    0.7
+   ],
+   "global": true,
+   "highlight": [
+    0.65,
+    0.35,
+    0.75
+   ],
+   "icon": "\ue03b"
+  },
+  "__account__": {
+   "character": "Spaz",
+   "color": [
+    0.5,
+    0.25,
+    1.0
+   ],
+   "global": false,
+   "highlight": [
+    0.13,
+    0.13,
+    0.13
+   ],
+   "icon": "\ue01e"
+  }
+ },
+ "Plugins": {
+  "app.Mods": {
+   "enabled": true
+  },
+  "reload_profiles.profiles": {
+   "enabled": true
+  }
+ },
+ "Port": 43210,
+ "SceneV1 Host Protocol": 57,
+ "Show Tutorial": false,
+ "Signed In Last Session": false,
+ "Team Tournament Playlists": {},
+ "Teams Series Length": 7,
+ "Use Native Python REPL": false,
+ "launchCount": 250,
+ "lc14173": 1,
+ "lc14292": 1
+}

@@ -1,0 +1,22 @@
+[database]
+default = "mongodb"
+
+[mongodb]
+uri = ""
+database = "bs"
+maxPoolSize = 100
+minPoolSize = 10
+connectTimeoutMS = 10000
+
+[postgres]
+pass = ""
+username = ""
+
+
+[chat_commands]
+prefixes = ["/", ".", "?", "!", "*", "@"]
+
+[shop]
+path = "/data/shop/shop.json"
+name = "Omocat Store"
+
